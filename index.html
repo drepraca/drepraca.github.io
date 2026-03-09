@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>André Praça | Pesquisa e Publicações</title>
+    <style>
+        /* Estilos CSS embutidos para facilitar a criação */
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #34495e;
+            --accent-color: #2980b9;
+            --bg-color: #f8f9fa;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin: 0.5rem 0 0;
+            font-size: 1.2rem;
+            font-weight: 300;
+        }
+
+        nav {
+            background-color: var(--secondary-color);
+            display: flex;
+            justify-content: center;
+            padding: 1rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 2rem;
+            background: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        section {
+            padding: 2rem 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        section:last-child {
+            border-bottom: none;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            border-left: 4px solid var(--accent-color);
+            padding-left: 10px;
+        }
+
+        .profile-section {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--accent-color);
+        }
+
+        .links-academicos a {
+            display: inline-block;
+            margin-top: 10px;
+            margin-right: 15px;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .links-academicos a:hover {
+            text-decoration: underline;
+        }
+
+        .publicacao {
+            margin-bottom: 1.5rem;
+        }
+
+        .publicacao-titulo {
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+
+        .publicacao-autores {
+            font-style: italic;
+            color: #666;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        /* Responsividade para celulares */
+        @media (max-width: 600px) {
+            .profile-section {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav {
+                flex-direction: column;
+                align-items: center;
+            }
+            nav a {
+                margin: 0.5rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>André Praça</h1>
+        <p>Pesquisador | Acadêmico | [Sua Área de Atuação]</p>
+    </header>
+
+    <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#pesquisa">Pesquisa</a>
+        <a href="#publicacoes">Publicações</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="container">
+        <section id="sobre">
+            <h2>Sobre Mim</h2>
+            <div class="profile-section">
+                <img src="https://via.placeholder.com/150" alt="Foto de André Praça" class="profile-pic">
+                <div>
+                    <p>Olá! Sou André Praça, pesquisador na área de [Sua Área]. Meu trabalho foca principalmente em [Tema 1], [Tema 2] e [Tema 3]. Atualmente sou [Seu Cargo/Estudante] na [Nome da Instituição].</p>
+                    <div class="links-academicos">
+                        <a href="[LINK_DO_SEU_LATTES]" target="_blank">Currículo Lattes</a>
+                        <a href="[LINK_DO_SEU_ORCID]" target="_blank">ORCID</a>
+                        <a href="[LINK_PARA_SEU_CV_PDF]" target="_blank">Download CV (PDF)</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pesquisa">
+            <h2>Áreas de Pesquisa</h2>
+            <ul>
+                <li><strong>Área 1:</strong> Breve descrição sobre o que você pesquisa nesta área.</li>
+                <li><strong>Área 2:</strong> Breve descrição sobre o que você pesquisa nesta área.</li>
+            </ul>
+        </section>
+
+        <section id="publicacoes">
+            <h2>Publicações Recentes</h2>
+            
+            <div class="publicacao">
+                <div class="publicacao-titulo">Título do seu Artigo Mais Recente</div>
+                <div class="publicacao-autores">Praça, A., Autor2, B., Autor3, C. (2025)</div>
+                <div><em>Nome da Revista ou Conferência</em>. <a href="#">[PDF]</a> <a href="#">[DOI]</a></div>
+            </div>
+
+            <div class="publicacao">
+                <div class="publicacao-titulo">Outro Artigo Importante da sua Carreira</div>
+                <div class="publicacao-autores">Praça, A., Autor2, B. (2024)</div>
+                <div><em>Nome da Revista ou Conferência</em>. <a href="#">[PDF]</a> <a href="#">[DOI]</a></div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <h2>Contato</h2>
+            <p>Sinta-se à vontade para entrar em contato para colaborações ou dúvidas sobre minha pesquisa.</p>
+            <ul>
+                <li><strong>Email:</strong> seu-email@instituicao.edu.br</li>
+                <li><strong>LinkedIn:</strong> <a href="#">linkedin.com/in/seu-perfil</a></li>
+                <li><strong>GitHub:</strong> <a href="#">github.com/seu-usuario</a></li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2026 André Praça. Criado e hospedado com GitHub Pages.
+    </footer>
+
+</body>
+</html>
